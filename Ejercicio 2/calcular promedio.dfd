@@ -1,0 +1,19 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+63
+'Ingrese 3 numeros para realizar su promedio correspondiente:' 
+5
+1
+5
+A,B,C
+4
+1
+29
+'Su promedio es: ', (A+B+C)/3
+1
